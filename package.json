@@ -1,0 +1,12 @@
+{
+  "name": "browser-shot",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "start": "node test.js",
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "puppeteer": "^24.39.1"
+  }
+}
